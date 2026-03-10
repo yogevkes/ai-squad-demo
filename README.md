@@ -4,7 +4,7 @@
 
 This repository showcases [Squad](https://github.com/bradygaster/squad) - an advanced AI agent orchestration framework that runs autonomous teams of specialized agents to handle software development tasks.
 
-📖 **Read the story:** [How an AI Squad Changed My Productivity](blog-draft.md) - A personal account of building and running an autonomous AI team.
+📖 **Read the story:** [How an AI Squad Changed My Productivity]([blog-draft.md](https://www.tamirdresher.com/blog/2026/03/10/organized-by-ai)) - A personal account of building and running an autonomous AI team.
 
 🎯 **Live Demo:** This repository itself is the demo - see [GETTING_STARTED.md](GETTING_STARTED.md) to set up your own Squad.
 
