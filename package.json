@@ -4,7 +4,8 @@
   "description": "AI Squad Demo - Multi-agent collaboration for software development",
   "scripts": {
     "squad": "squad",
-    "ralph": "pwsh -File ralph-watch.ps1"
+    "ralph": "pwsh -File ralph-watch.ps1",
+    "ralph-claude": "pwsh -File ralph-watch-claude.ps1"
   },
   "keywords": [
     "ai",

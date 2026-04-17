@@ -8,19 +8,27 @@ This is a Squad demo repository showcasing an AI-powered team of specialized age
 
 ## Key Commands
 
-### Squad Operations
+### Squad Operations (Anthropic-Only)
 ```bash
-# Install Squad CLI globally
-npm install -g @bradygaster/squad
-
-# Use Squad CLI locally (configured in package.json)
-npm run squad
-
-# Start Ralph Watch (autonomous monitoring)
-npm run ralph
+# Start Ralph Watch with Claude Code engine (Anthropic-only)
+npm run ralph-claude
 # Alternative: 
+pwsh -File ralph-watch-claude.ps1
+
+# Original Ralph Watch (requires GitHub Copilot CLI)
+npm run ralph
 pwsh -File ralph-watch.ps1
 ```
+
+### Anthropic Claude Integration ⚡
+This Squad system is configured **exclusively** for Anthropic products:
+- **Engine**: Claude Code (instead of GitHub Copilot CLI)
+- **Premium tasks** (security, complex reasoning): Claude 3 Opus  
+- **Standard tasks** (code, infrastructure): Claude 3 Sonnet  
+- **Fast tasks** (documentation, monitoring): Claude 3 Haiku
+- **Zero additional costs** - uses your Claude Pro subscription
+- **Automatic model selection** based on agent specialization and task complexity
+- **No GitHub Copilot dependency** - pure Anthropic stack
 
 ### Squad Monitor Dashboard
 ```bash

@@ -1,8 +1,9 @@
-# Squad Demo Repository
+# Squad Demo Repository - Anthropic Edition
 
-> **AI-Powered Team of Specialized Agents for Software Development**
+> **AI-Powered Team of Specialized Agents for Software Development**  
+> **🔥 Powered Exclusively by Anthropic Claude Models**
 
-This repository showcases [Squad](https://github.com/bradygaster/squad) - an advanced AI agent orchestration framework that runs autonomous teams of specialized agents to handle software development tasks.
+This repository showcases a customized version of Squad - an advanced AI agent orchestration framework adapted to run **exclusively on Anthropic Claude models** via Claude Pro subscription, eliminating dependency on GitHub Copilot CLI.
 
 📖 **Read the story:** [How an AI Squad Changed My Productivity]([blog-draft.md](https://www.tamirdresher.com/blog/2026/03/10/organized-by-ai)) - A personal account of building and running an autonomous AI team.
 
@@ -17,6 +18,26 @@ Squad is a next-generation AI agent framework that goes beyond single-agent assi
 - **Learn continuously** by documenting patterns and decisions
 - **Execute in parallel** handling multiple issues simultaneously
 - **Integrate deeply** with GitHub (issues, PRs, projects, workflows)
+
+## 🔥 **Anthropic-Only Features**
+
+### **Claude Code Engine**
+- Replaces GitHub Copilot CLI with Claude Code execution
+- Uses your **Claude Pro subscription** with no additional API costs
+- Automatic model tier selection based on task complexity
+- Pure Anthropic technology stack
+
+### **Smart Model Routing**
+- **Claude 3 Opus**: Security analysis, complex reasoning tasks
+- **Claude 3 Sonnet**: Code implementation, infrastructure work  
+- **Claude 3 Haiku**: Documentation, monitoring, simple tasks
+- Agent-specific model preferences (Worf gets Opus, Seven gets Haiku, etc.)
+
+### **Ralph Watch - Claude Edition**
+- Autonomous monitoring powered by Claude Code
+- No GitHub Copilot dependency
+- Full observability with structured logging
+- Teams notifications and project board integration
 
 ## ✨ Key Features Demonstrated
 

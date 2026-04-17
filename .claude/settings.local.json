@@ -5,7 +5,12 @@
       "Bash(npm --version)",
       "Bash(gh --version)",
       "Bash(pwsh -Command \"Get-Host | Select-Object Version\")",
-      "Bash(dotnet --version)"
+      "Bash(dotnet --version)",
+      "Bash(winget install --id Microsoft.DotNet.SDK.8 --accept-source-agreements --accept-package-agreements --force)",
+      "Bash(\"C:\\Program Files\\PowerShell\\7\\pwsh.exe\" -Command \"Get-Host | Select-Object Version\")",
+      "Read(//c/Program Files/**)",
+      "Bash(\"C:\\Program Files\\GitHub CLI\\gh.exe\" copilot -- --help)",
+      "Read(//c/Users/Admin/.squad/**)"
     ],
     "deny": [],
     "ask": []
